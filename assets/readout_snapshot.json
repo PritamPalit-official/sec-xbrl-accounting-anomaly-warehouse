@@ -1,0 +1,318 @@
+{
+  "source_mode": "synthetic_edgar_10k",
+  "thresholds": {
+    "beneish_m_score_cutoff": -1.78,
+    "altman_safe_cutoff": 2.99,
+    "altman_distress_cutoff": 1.81
+  },
+  "warehouse_counts": {
+    "raw_sub_filings": 750,
+    "raw_tag_elements": 27,
+    "raw_pre_rows": 12750,
+    "raw_num_facts": 72750,
+    "raw_num_cleanly_joined": 72750,
+    "dim_companies": 150,
+    "fct_xbrl_facts_normalized": 12750,
+    "mart_standardized_financials_rows": 750,
+    "mart_forensic_scores_rows": 750,
+    "fiscal_years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "sectors": [
+      "Consumer",
+      "Energy",
+      "Healthcare",
+      "Industrials",
+      "Technology"
+    ]
+  },
+  "xbrl_normalization_checks": {
+    "balance_identity_passed_rows": 750,
+    "balance_identity_total_rows": 750,
+    "balance_identity_pass_rate_pct": 100.0,
+    "max_balance_identity_diff_usd": 0.0,
+    "revenue_gaap_tag_variants_coalesced": {
+      "RevenueFromContractWithCustomerExcludingAssessedTax": 305,
+      "Revenues": 275,
+      "SalesRevenueNet": 170
+    }
+  },
+  "beneish_detection_stats": {
+    "evaluable_company_years": 600,
+    "flagged_manipulator_company_years": 18,
+    "distinct_flagged_companies": 18,
+    "manipulation_flag_rate_pct": 3.0,
+    "flagged_mean_m_score": -0.097,
+    "flagged_median_m_score": -0.144,
+    "flagged_max_m_score": 0.505,
+    "normal_mean_m_score": -2.628,
+    "normal_median_m_score": -2.606,
+    "flagged_mean_dsri": 2.136,
+    "normal_mean_dsri": 0.986,
+    "flagged_mean_tata": 0.1742,
+    "normal_mean_tata": -0.0336
+  },
+  "altman_z_stats": {
+    "all_company_years": 750,
+    "zone_counts_all_years": {
+      "Safe": 525,
+      "Grey": 125,
+      "Distress": 100
+    },
+    "latest_fiscal_year": 2025,
+    "zone_counts_latest_year": {
+      "Safe": 102,
+      "Grey": 25,
+      "Distress": 23
+    },
+    "distinct_distress_companies": 23,
+    "median_z_score_safe": 4.844,
+    "median_z_score_grey": 2.097,
+    "median_z_score_distress": 0.593
+  },
+  "forensic_risk_tier_counts": {
+    "Clean": 513,
+    "Grey Monitor": 125,
+    "Distress Watch": 94,
+    "Manipulation Alert": 12,
+    "Dual Red Flag": 6
+  },
+  "top_flagged_filings": [
+    {
+      "ticker": "BETK",
+      "company_name": "BEACON SYSTEMS INC.",
+      "sector": "Technology",
+      "fiscal_year": 2023,
+      "beneish_m_score": 0.5054958041807753,
+      "dsri": 2.515543173618406,
+      "gmi": 1.2958584164369302,
+      "aqi": 1.2410288387702113,
+      "tata": 0.1782891451310883,
+      "altman_z_score": 4.834502624448666,
+      "altman_zone": "Safe",
+      "primary_anomaly_driver": "DSRI (Receivables Bloat)"
+    },
+    {
+      "ticker": "PIEJ",
+      "company_name": "PINNACLE ENERGY PARTNERS",
+      "sector": "Energy",
+      "fiscal_year": 2024,
+      "beneish_m_score": 0.434479631543233,
+      "dsri": 2.5060586140227095,
+      "gmi": 1.6943215463829957,
+      "aqi": 1.1915744322106705,
+      "tata": 0.16378151634271296,
+      "altman_z_score": 4.096852903587798,
+      "altman_zone": "Safe",
+      "primary_anomaly_driver": "DSRI (Receivables Bloat)"
+    },
+    {
+      "ticker": "ORHQ",
+      "company_name": "ORION BIOPHARMA INC.",
+      "sector": "Healthcare",
+      "fiscal_year": 2023,
+      "beneish_m_score": 0.31686211149313337,
+      "dsri": 2.3665983178609595,
+      "gmi": 1.236572182451206,
+      "aqi": 1.2498077633421063,
+      "tata": 0.19028453942209067,
+      "altman_z_score": 4.338054647135883,
+      "altman_zone": "Safe",
+      "primary_anomaly_driver": "DSRI (Receivables Bloat)"
+    },
+    {
+      "ticker": "QUHG",
+      "company_name": "QUANTUM BIOPHARMA INC.",
+      "sector": "Healthcare",
+      "fiscal_year": 2023,
+      "beneish_m_score": 0.08236011756054296,
+      "dsri": 2.254602293757422,
+      "gmi": 1.2727289541407696,
+      "aqi": 1.2427641233057598,
+      "tata": 0.161536582646622,
+      "altman_z_score": 4.557850985223209,
+      "altman_zone": "Safe",
+      "primary_anomaly_driver": "DSRI (Receivables Bloat)"
+    },
+    {
+      "ticker": "CACI",
+      "company_name": "CASCADE RETAIL GROUP",
+      "sector": "Consumer",
+      "fiscal_year": 2023,
+      "beneish_m_score": 0.015837296341096097,
+      "dsri": 1.9072250917044091,
+      "gmi": 1.38984698107534,
+      "aqi": 1.3360692142485013,
+      "tata": 0.20672038659420416,
+      "altman_z_score": 3.8771682734265567,
+      "altman_zone": "Safe",
+      "primary_anomaly_driver": "TATA (Accruals Quality)"
+    },
+    {
+      "ticker": "TIIM",
+      "company_name": "TITAN INDUSTRIES INC.",
+      "sector": "Industrials",
+      "fiscal_year": 2023,
+      "beneish_m_score": 0.0002635731411180786,
+      "dsri": 1.958327883013003,
+      "gmi": 1.483215906610377,
+      "aqi": 1.2905467521599958,
+      "tata": 0.17960531535587607,
+      "altman_z_score": 3.6908840800232987,
+      "altman_zone": "Safe",
+      "primary_anomaly_driver": "DSRI (Receivables Bloat)"
+    },
+    {
+      "ticker": "NOIR",
+      "company_name": "NOVA INDUSTRIES INC.",
+      "sector": "Industrials",
+      "fiscal_year": 2024,
+      "beneish_m_score": -0.08085948582069474,
+      "dsri": 1.8100229619322665,
+      "gmi": 1.5909201856534771,
+      "aqi": 1.409933474687869,
+      "tata": 0.15940386981490726,
+      "altman_z_score": 4.391541825594648,
+      "altman_zone": "Safe",
+      "primary_anomaly_driver": "TATA (Accruals Quality)"
+    },
+    {
+      "ticker": "AEIH",
+      "company_name": "AEGIS INDUSTRIES INC.",
+      "sector": "Industrials",
+      "fiscal_year": 2024,
+      "beneish_m_score": -0.0855793712159062,
+      "dsri": 2.0027337484081182,
+      "gmi": 1.4291785442410105,
+      "aqi": 1.2791627874410705,
+      "tata": 0.18473190471820838,
+      "altman_z_score": 3.5655260889733205,
+      "altman_zone": "Safe",
+      "primary_anomaly_driver": "DSRI (Receivables Bloat)"
+    },
+    {
+      "ticker": "ATTP",
+      "company_name": "ATLAS SYSTEMS INC.",
+      "sector": "Technology",
+      "fiscal_year": 2024,
+      "beneish_m_score": -0.13633763035746432,
+      "dsri": 1.8416675429645128,
+      "gmi": 1.2526388639533632,
+      "aqi": 1.2205644975892491,
+      "tata": 0.2010473011400349,
+      "altman_z_score": 4.752414769713066,
+      "altman_zone": "Safe",
+      "primary_anomaly_driver": "TATA (Accruals Quality)"
+    },
+    {
+      "ticker": "COCN",
+      "company_name": "COBALT RETAIL GROUP",
+      "sector": "Consumer",
+      "fiscal_year": 2024,
+      "beneish_m_score": -0.15188565656129221,
+      "dsri": 1.893024341571179,
+      "gmi": 1.450343451280947,
+      "aqi": 1.3153666807802293,
+      "tata": 0.16717076842081915,
+      "altman_z_score": 4.196908849519956,
+      "altman_zone": "Safe",
+      "primary_anomaly_driver": "DSRI (Receivables Bloat)"
+    }
+  ],
+  "sector_summary_latest_year": [
+    {
+      "sector": "Consumer",
+      "fiscal_year": 2025,
+      "companies_count": 30,
+      "beneish_evaluable_count": 30.0,
+      "manipulator_count": 0.0,
+      "manipulator_rate_pct": 0.0,
+      "distress_count": 5.0,
+      "distress_rate_pct": 16.67,
+      "dual_red_flag_count": 0.0,
+      "median_m_score": -2.621,
+      "median_z_score": 4.342,
+      "avg_dsri": 0.969,
+      "avg_tata": -0.0344
+    },
+    {
+      "sector": "Energy",
+      "fiscal_year": 2025,
+      "companies_count": 30,
+      "beneish_evaluable_count": 30.0,
+      "manipulator_count": 0.0,
+      "manipulator_rate_pct": 0.0,
+      "distress_count": 5.0,
+      "distress_rate_pct": 16.67,
+      "dual_red_flag_count": 0.0,
+      "median_m_score": -2.714,
+      "median_z_score": 4.453,
+      "avg_dsri": 0.99,
+      "avg_tata": -0.0561
+    },
+    {
+      "sector": "Healthcare",
+      "fiscal_year": 2025,
+      "companies_count": 30,
+      "beneish_evaluable_count": 30.0,
+      "manipulator_count": 0.0,
+      "manipulator_rate_pct": 0.0,
+      "distress_count": 4.0,
+      "distress_rate_pct": 13.33,
+      "dual_red_flag_count": 0.0,
+      "median_m_score": -2.546,
+      "median_z_score": 5.044,
+      "avg_dsri": 0.963,
+      "avg_tata": -0.0204
+    },
+    {
+      "sector": "Industrials",
+      "fiscal_year": 2025,
+      "companies_count": 30,
+      "beneish_evaluable_count": 30.0,
+      "manipulator_count": 0.0,
+      "manipulator_rate_pct": 0.0,
+      "distress_count": 4.0,
+      "distress_rate_pct": 13.33,
+      "dual_red_flag_count": 0.0,
+      "median_m_score": -2.627,
+      "median_z_score": 4.392,
+      "avg_dsri": 0.965,
+      "avg_tata": -0.039
+    },
+    {
+      "sector": "Technology",
+      "fiscal_year": 2025,
+      "companies_count": 30,
+      "beneish_evaluable_count": 30.0,
+      "manipulator_count": 0.0,
+      "manipulator_rate_pct": 0.0,
+      "distress_count": 5.0,
+      "distress_rate_pct": 16.67,
+      "dual_red_flag_count": 0.0,
+      "median_m_score": -2.537,
+      "median_z_score": 5.18,
+      "avg_dsri": 0.967,
+      "avg_tata": -0.0165
+    }
+  ],
+  "export_row_counts": {
+    "dim_companies": 150,
+    "dim_taxonomy_tags": 27,
+    "fct_xbrl_facts": 12750,
+    "mart_standardized_financials": 750,
+    "mart_forensic_scores": 750,
+    "mart_sector_anomaly_summary": 25,
+    "mart_gaap_tag_usage": 27
+  },
+  "chart_files": [
+    "01_beneish_vs_altman_quadrant.png",
+    "02_beneish_8_indices_fingerprint.png",
+    "03_sector_anomaly_and_distress_rates.png",
+    "04_xbrl_gaap_tag_coalescing_and_trajectory.png"
+  ]
+}

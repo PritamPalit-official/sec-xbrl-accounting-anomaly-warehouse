@@ -1,0 +1,2 @@
+# Drop official SEC EDGAR Financial Statement Data Sets here (sub.txt, num.txt, tag.txt, pre.txt).
+# When absent, xbrlkit deterministically generates synthetic multi-year 10-K filings (seed=42).
