@@ -1,5 +1,7 @@
 # SEC XBRL Corporate Financial Ratio & Accounting-Anomaly Warehouse
 
+**Live Streamlit App:** [https://pritampalit-official-sec-xbrl-accounting-anomaly-war-app-cb58is.streamlit.app/](https://pritampalit-official-sec-xbrl-accounting-anomaly-war-app-cb58is.streamlit.app/)
+
 An end-to-end SEC EDGAR XBRL financial forensics data warehouse built in **DuckDB** and **BigQuery Standard SQL** that normalizes raw 10-K filings (`sub.txt`, `tag.txt`, `pre.txt`, `num.txt`), enforces point-in-time (`qtrs = 0`) vs. annualized (`qtrs = 4`) period isolation, coalesces US-GAAP tag variants into standardized financial statements, and computes **8-factor Beneish M-Scores** via SQL `LAG()` alongside **Altman Z-Score** insolvency zones.
 
 ---
